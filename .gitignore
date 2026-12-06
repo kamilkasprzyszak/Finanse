@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+data/pdfs/
+data/parsed_md/
+data/market_cache/
+data/inbox/
+data/colab_notebooks/
+data/zwyciezcy_benchmarku/
+data/*.db
+data/*.db-journal
